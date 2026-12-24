@@ -38,7 +38,7 @@ const GIFTS = [
 const LETTER =
   "Si pudiera guardar algo de este año, serían todos esos pequeños momentos que hicieron que mi mundo fuera un poquito más bonito.\n\nAunque hoy haya kilómetros entre nosotros, miramos la misma luna, y cada día que pasa es uno menos para abrazarte.\n\nGracias por formar parte de mi historia.\n\nY si hay algo que deseo para esta Navidad, es que todavía nos queden muchísimas historias por vivir.";
 // Fecha y hora reemplazables
-const CONTENT_UNLOCK_AT = "2026-12-24T00:00:00-06:00"; // fecha y hora para desbloquear la web. Formato: "AAAA-MM-DDTHH:mm:ss-06:00"
+const CONTENT_UNLOCK_AT = "2026-12-25T00:00:00-06:00"; // fecha y hora para desbloquear la web. Formato: "AAAA-MM-DDTHH:mm:ss-06:00"
 const MUSIC_URL = ""; // opcional: ruta a tu MP3 instrumental libre de derechos, p. ej. "musica.mp3"
 const REUNION = ""; // fecha del reencuentro "AAAA-MM-DD" (vacío = no se muestra)
 /* ------------------------------------------- */
